@@ -8,8 +8,7 @@
 
 <a href="https://github.com/Tan-Saphea"><img src="https://images.weserv.nl/?url=github.com/Tan-Saphea.png&mask=circle&w=80&h=80" width="80" alt="Tan-Saphea avatar"></a>
 
-[![Tan-Saphea's GitHub stats](https://github-readme-stats.vercel.app/api?username=Tan-Saphea&show_icons=true&theme=default&bg_color=ffffff&hide_border=true)](https://github.com/Tan-Saphea)
-
+[![GitHub Streak](https://github-readme-streak-stats-eight.vercel.app?user=Tan-Saphea&theme=neon&hide_border=true)](https://git.io/streak-stats)
 <br>
 
 <a href="https://github.com/shiliaiwei"><img src="https://images.weserv.nl/?url=github.com/shiliaiwei.png&mask=circle&w=80&h=80" width="80" alt="shiliaiwei avatar"></a>
