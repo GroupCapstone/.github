@@ -17,6 +17,6 @@
 
 <br>
 
-[snpinternationalschool.tech](https://snpinternationalschool.tech) · [https://api.snpinternationalschool.tech](https://api.snpinternationalschool.tech)
+[snpinternationalschool.tech](https://snpinternationalschool.tech) · [https://api.snpinternationalschool.tech](https://api.snpinternationalschool.tech) https://api.snpinternationalschool.tech/api/v1/changelog.txt
 
 </div>
