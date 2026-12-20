@@ -19,4 +19,6 @@
 
 [snpinternationalschool.tech](https://snpinternationalschool.tech)  
 
+[SNPIS](https://snpis.eu.cc)  
+
 </div>
