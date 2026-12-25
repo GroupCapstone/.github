@@ -4,9 +4,7 @@
 
 Please do not report security vulnerabilities through public GitHub issues.
 
-Report them privately by email to the GroupCapstone team:
-
-- phumcodeacademy.kh778@gmail.com
+Use GitHub's private vulnerability reporting for the affected repository if it is available. If it is not available, contact a GroupCapstone organization owner privately through GitHub and ask for a private channel before sharing any details.
 
 Include a clear description of the issue, the affected repository, and steps to reproduce it if possible. Do not include real credentials, tokens, or personal data in your report.
 
