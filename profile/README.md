@@ -2,13 +2,13 @@
 
 ## Hey, this is us 👋
 
-![Your Team Banner](YOUR_REAL_BANNER_IMAGE_URL_HERE)
-
-We build for the permanent record with every line of code answering to formal research and standing on undeniable real world evidence. Since *Month Year*, our team has documented *X research references*, built *8 interconnected repositories*, and validated every architectural decision with *working production code*.
+![Your Team Banner](https://raw.githubusercontent.com/GroupCapstone/.github/refs/heads/main/upsampled_img_15983740616412340096.jpg)
 
 </div>
 
 <div align="left">
+
+Built on research and proven by real world evidence.
 
 ### 📚 Backed by research and evidence
 
